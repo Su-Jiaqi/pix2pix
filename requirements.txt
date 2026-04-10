@@ -1,0 +1,7 @@
+torch
+torchvision
+Pillow
+numpy
+scikit-image
+scikit-learn
+shapely
